@@ -1,0 +1,5 @@
+{
+  "name": "X-Ray Fracture Detector",
+  "description": "An AI-powered application to analyze X-ray images. The AI validates if the uploaded image is an X-ray of a bone and then checks for potential fractures, providing a preliminary analysis and suggested next steps.",
+  "requestFramePermissions": []
+}
